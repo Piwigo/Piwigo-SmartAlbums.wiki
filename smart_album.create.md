@@ -18,7 +18,7 @@ This method requires an HTTP POST request.
 List of filters parameters
 | type          | cond                                                                                      | value                                                                                       |
 |---------------|--------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|
-| tags          | `all`, `one`, `none`, `only`                                                               | Comma-separated tag IDs (e.g. `"23,45,87"`)                                                 |
+| tags          | `all`, `one`, `none`, `only`                                                               | Each value can be either a tag name (creates a new tag) or an existing tag ID wrapped with `~~` (e.g. `"New tag,Another One,~~87~~"`). <br /> This example creates two tags and references one existing tag.                                            |
 | date          | `the_post`, `before_post`, `after_post`, `the_taken`, `before_taken`, `after_taken`       | Date string in `YYYY-MM-DD` format                                                         |
 | name          | `contain`, `begin`, `end`, `not_contain`, `not_begin`, `not_end`, `regex`                 | A string or regular expression to match photo names                                        |
 | album         | `all`, `one`, `none`, `only`                                                               | Comma-separated album IDs (optionally with `true/false` as first value for recursive flag) |
